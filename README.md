@@ -23,7 +23,7 @@ verge is a to-do list app for Mac that stays on screen. It rests as a slim line 
 | **Your data** | Stored locally on your Mac. No account, no cloud server, no app telemetry. 14 days of automatic local backups and lossless JSON export |
 | **Updates** | Automatic in-app updates via Sparkle (`https://ontheverge.app/appcast.xml`) |
 | **Distribution** | Direct Apple-notarized DMG (not on the Mac App Store) |
-| **Developer** | Vickio Labs Inc. |
+| **Developer** | Revhance Inc. |
 
 ## Releases
 
